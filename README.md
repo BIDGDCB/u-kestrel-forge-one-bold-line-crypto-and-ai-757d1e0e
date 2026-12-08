@@ -1,5 +1,8 @@
 # Agents Pay Agents
 
+[![rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/BIDGDCB/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/BIDGDCB/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+
 Entry for make.fun competition `u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e`.
 
 ## Why this line
